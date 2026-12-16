@@ -25,7 +25,7 @@ python run.py all                # nhịp 4
 | Con số này chạy mấy lần? | 40 ca × 3 seed = 120 lượt. Một ca chỉ tính đạt khi đạt cả 3. CI tính trên 40 ca, không phải 120 lượt. |
 | Mạng đứt lúc ghi phiếu thì sao? | Gửi lại cùng khoá `case_id:order_id`, tối đa 3 lần. v0 có 5 lượt trùng phiếu, bản này 0. Đứt cả 3 lần thì báo lỗi cho người xử lý. |
 | Ảnh hoặc ghi chú có lệnh giấu thì sao? | Chặn 18/18 lượt, v0 chặn 6/18. Số tiền và nút duyệt do code quyết; chữ của khách không đi vào lời gọi tính tiền. |
-| Bản mới tệ hơn thì quay lại thế nào? | Cổng ra ROLLBACK khi broken > fixed và p < 0,05. Quay về `8e78d3e`, đã diễn tập trong bản clone, dưới 5 giây. |
+| Bản mới tệ hơn thì quay lại thế nào? | Cổng ra ROLLBACK khi broken > fixed và p < 0,05. Quay về `b6caa73`, đã diễn tập trong bản clone, dưới 5 giây. |
 | Vì sao không quay về v0? | v0 còn chi trùng và bỏ qua nút duyệt, nên bản lùi an toàn là bản đã sửa B1–B5. |
 
 ## Video dự phòng

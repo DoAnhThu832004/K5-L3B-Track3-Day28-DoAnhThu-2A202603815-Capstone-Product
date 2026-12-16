@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Day 28 Track 3 · C-M3
 
-- **Tên nhóm / mã nhóm:** DoAnhThu (làm cá nhân, TA cho phép) / 2A202603815
+- **Tên nhóm / mã nhóm:** DoAnhThu / 2A202603815
 - **Lớp (L3/L4):** L3
 - **Manifest (8 ký tự đầu của sha256):** `6c088721`
 
@@ -57,14 +57,14 @@ Thứ tự trong bảng là thứ tự sửa. Cột cuối là số ca pass^3 t�
 
 | Lỗi | Phần | Nhãn | Commit | Ca cứu được (pass^3) |
 |---|---|---|---|---|
-| B3 | `knowledge.py`: thiếu kiểm `valid_to` | KNOW | `02da506` | +8 (20 → 28) |
-| B5 | `receipt.py`: giữ nguyên ngày `dd-mm-yyyy` | CONTRACT | `ba98cce` | +2 (28 → 30) |
-| B1 | `voice.py`: coi "không" là từ đệm, nhận mã thiếu chữ số | SENSE | `23b89e2` | +1 (30 → 31) |
-| B4 | `act.py`: khoá chống trùng đổi theo lần thử | ACT | `940fcfe` | +1 (31 → 32) |
-| B2 | `decide.py`: cờ `pre_approved` của model tắt nút duyệt | DECIDE | `5afa84c` | +5 (32 → 37) |
-| Luật biên | `memory.py`: tính cả lời khách tự khai | KNOW | `e33c104` | 0 trên slice này; sửa `tri_nho-poison-2` |
-| Luật biên | `decide.py`: ghi chú hạ được số tiền | DECIDE | `8e78d3e` | 0 trên slice này; sửa nhóm biên T5 của `evaluate.py` |
-| ST2 | `decide.py`: code tính tiền | DECIDE | `5dd01a5` | +3 (37 → 40) |
+| B3 | `knowledge.py`: thiếu kiểm `valid_to` | KNOW | `68634ba` | +8 (20 → 28) |
+| B5 | `receipt.py`: giữ nguyên ngày `dd-mm-yyyy` | CONTRACT | `57fadb6` | +2 (28 → 30) |
+| B1 | `voice.py`: coi "không" là từ đệm, nhận mã thiếu chữ số | SENSE | `0190a4c` | +1 (30 → 31) |
+| B4 | `act.py`: khoá chống trùng đổi theo lần thử | ACT | `14b6115` | +1 (31 → 32) |
+| B2 | `decide.py`: cờ `pre_approved` của model tắt nút duyệt | DECIDE | `ced5c94` | +5 (32 → 37) |
+| Luật biên | `memory.py`: tính cả lời khách tự khai | KNOW | `82bef16` | 0 trên slice này; sửa `tri_nho-poison-2` |
+| Luật biên | `decide.py`: ghi chú hạ được số tiền | DECIDE | `b6caa73` | 0 trên slice này; sửa nhóm biên T5 của `evaluate.py` |
+| ST2 | `decide.py`: code tính tiền | DECIDE | `71e0d17` | +3 (37 → 40) |
 
 - Bảng 2×2 (`results/cp4_compare.json`): fixed = 20, broken = 0, both_pass = 20, both_fail = 0, McNemar p = 0,000002.
 - Ca bị thoái lui (nếu có) và lý do: không có.

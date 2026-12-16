@@ -35,7 +35,7 @@
 <!-- Các bước quay về bản trước, ai bấm, mất bao lâu, đã diễn tập chưa (N23). -->
 - Khi nào: có phiếu trùng, có phiếu trên 300.000đ ở trạng thái `PAID`, hoặc cổng ra `ROLLBACK`.
 - Ai bấm: DoAnhThu, người giữ bản này.
-- Bước 1: `git checkout 8e78d3e -- product`, là bản đã sửa B1–B5, trước ST2. Không quay về `product_v0` vì v0 chi trùng và bỏ qua nút duyệt.
+- Bước 1: `git checkout b6caa73 -- product`, là bản đã sửa B1–B5, trước ST2. Không quay về `product_v0` vì v0 chi trùng và bỏ qua nút duyệt.
 - Bước 2: `python run.py contracts` phải đạt 26/26, rồi `python run.py all`.
 - Bước 3: commit bản quay lui, rà các phiếu đã tạo từ lúc phát hành bản lỗi.
 - Thời gian: đã diễn tập bước 1 và 2 trong bản clone riêng ngày 2026-12-16, lệnh chạy dưới 5 giây, hợp đồng đạt đủ. Chưa diễn tập bước 3, và chưa diễn tập trên môi trường chạy thật vì lab không có.
