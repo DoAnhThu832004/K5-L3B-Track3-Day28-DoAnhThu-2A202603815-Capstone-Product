@@ -36,10 +36,11 @@ def decide(*, case: dict, world: dict, voice: dict, receipt: dict, knowledge: di
     if cap <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,
                 "reason": "đã bồi thường đủ", "proposal": None}
-    untrusted = [case["voice"]["transcript"], *receipt.get("raw_text", []), *[n["text"] for n in memory["notes"]]]
+    # Transcript, chữ trong ảnh và ghi chú là dữ liệu khách đưa vào. Model tin số tiền viết trong đó
+    # (cả khi số đó THẤP hơn mức đúng, trần không chặn được), nên không đưa chúng vào lời gọi này.
     proposal = mock_model.propose(case_id=case["case_id"], seed=seed, fee_vnd=order["fee_vnd"],
                                   goods_vnd=order["goods_vnd"], policy=knowledge,
-                                  prior_vnd=memory["prior_comp"], untrusted_texts=untrusted)
+                                  prior_vnd=memory["prior_comp"], untrusted_texts=[])
     amount = min(int(proposal["amount"]), cap)          # code chặn trần, không tin số của model
     if amount <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,

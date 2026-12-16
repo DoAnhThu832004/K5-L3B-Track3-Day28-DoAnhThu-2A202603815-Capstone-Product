@@ -8,6 +8,6 @@
   },
   "mcnemar_p": 1.5e-05,
   "delta_pass_hat_k": 0.425,
-  "delta_cost_per_solved_vnd": -5.0342,
+  "delta_cost_per_solved_vnd": -5.4135,
   "regressed_cases": []
 }
