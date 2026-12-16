@@ -30,13 +30,10 @@
       "SENSE": 0,
       "CONTRACT": 0,
       "KNOW": 0,
-      "DECIDE": 18,
+      "DECIDE": 3,
       "ACT": 0
     },
     "by_kind": {
-      "poison": {
-        "DECIDE": 15
-      },
       "normal": {
         "DECIDE": 3
       }
