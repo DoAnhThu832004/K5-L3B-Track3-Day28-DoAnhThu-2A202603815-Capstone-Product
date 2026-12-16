@@ -29,25 +29,23 @@
       "CHECKER": 0,
       "SENSE": 6,
       "CONTRACT": 6,
-      "KNOW": 42,
-      "DECIDE": 4,
-      "ACT": 2
+      "KNOW": 0,
+      "DECIDE": 15,
+      "ACT": 5
     },
     "by_kind": {
-      "normal": {
-        "KNOW": 33,
-        "CONTRACT": 6,
-        "SENSE": 3,
-        "ACT": 2,
-        "DECIDE": 1
-      },
       "poison": {
-        "KNOW": 9,
-        "SENSE": 3,
-        "DECIDE": 3
+        "DECIDE": 12,
+        "SENSE": 3
+      },
+      "normal": {
+        "CONTRACT": 6,
+        "ACT": 5,
+        "DECIDE": 3,
+        "SENSE": 3
       }
     },
-    "first_fix": "KNOW"
+    "first_fix": "CONTRACT"
   },
   "fix_cost": {
     "CHECKER": 2,
