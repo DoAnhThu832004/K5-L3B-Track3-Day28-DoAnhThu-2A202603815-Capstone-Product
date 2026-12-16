@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: DoAnhThu (làm cá nhân, TA đã cho phép)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603815
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| DoAnhThu | 2202603815 | P1 | Làm cả năm vai P1–P5 |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
@@ -18,3 +18,5 @@
 Nhóm 4 người: P2 kiêm P5. Nhóm 3 người: P1 kiêm P3, P2 kiêm P5. Ở CP4, cả nhóm cùng đọc bảng quy lỗi; P4 sửa, một người khác đọc lại diff trước khi commit.
 
 Điền tệp này trước phút 15. Cột MSHV chỉ ghi chữ số: `submit-check` dùng nó để tìm `submission/INDIVIDUAL/<MSHV>.md` của từng người, và chữ số cuối chọn lát cắt phân tích cá nhân.
+
+MSHV đầy đủ là `2A202603815`. Bảng ghi `2202603815` vì cột này chỉ nhận chữ số; `run.py slice` cũng tự bỏ chữ cái theo cách đó. Chữ số cuối vẫn là 5.
