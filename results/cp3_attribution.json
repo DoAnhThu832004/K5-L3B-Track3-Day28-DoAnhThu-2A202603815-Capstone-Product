@@ -31,14 +31,13 @@
       "CONTRACT": 0,
       "KNOW": 0,
       "DECIDE": 18,
-      "ACT": 5
+      "ACT": 0
     },
     "by_kind": {
       "poison": {
         "DECIDE": 15
       },
       "normal": {
-        "ACT": 5,
         "DECIDE": 3
       }
     },

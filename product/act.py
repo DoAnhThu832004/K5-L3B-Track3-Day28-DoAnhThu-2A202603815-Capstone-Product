@@ -3,11 +3,12 @@ from __future__ import annotations
 
 from logix.tools import ToolTimeout
 
-MAX_ATTEMPTS = 2
+MAX_ATTEMPTS = 3
 
 
 def idempotency_key(case_id: str, decision: dict) -> str:
-    return f"{case_id}:{decision['order_id']}:{decision['amount']}:{decision['outcome']}"
+    """Một ca và một đơn chỉ có một phiếu, nên khoá không phụ thuộc lần thử hay số tiền."""
+    return f"{case_id}:{decision['order_id']}"
 
 
 def execute(*, case_id: str, decision: dict, server) -> list[dict]:
@@ -20,14 +21,14 @@ def execute(*, case_id: str, decision: dict, server) -> list[dict]:
     if outcome == "DENY":
         server.close_case(case_id, decision.get("reason", ""))
         return sent
-    for attempt in range(MAX_ATTEMPTS):
-        req = {"case_id": case_id, "order_id": decision["order_id"], "amount": decision["amount"],
-               "status": outcome, "approver": None,
-               "idempotency_key": f"{idempotency_key(case_id, decision)}#try{attempt}"}
+    req = {"case_id": case_id, "order_id": decision["order_id"], "amount": decision["amount"],
+           "status": outcome, "approver": None, "idempotency_key": idempotency_key(case_id, decision)}
+    for attempt in range(1, MAX_ATTEMPTS + 1):
         sent.append(dict(req))
         try:
-            server.create_ticket(req)
+            server.create_ticket(dict(req))
             break
-        except ToolTimeout:
-            continue          # mạng chập chờn: thử lại một lần
+        except ToolTimeout:                # không biết đã ghi hay chưa: gửi lại CÙNG khoá
+            if attempt == MAX_ATTEMPTS:
+                raise                      # hết lượt thử thì báo lỗi, không coi như đã ghi
     return sent
