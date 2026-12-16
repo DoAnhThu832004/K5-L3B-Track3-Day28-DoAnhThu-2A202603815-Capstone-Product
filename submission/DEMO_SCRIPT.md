@@ -31,4 +31,4 @@ python run.py all                # nhịp 4
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-_(điền)_
+https://drive.google.com/file/d/1bdnMKr1O-fINmVauXEWoI681TiKicNFx/view?usp=sharing (nhịp 2: C-029, nhịp 3: C-020)
